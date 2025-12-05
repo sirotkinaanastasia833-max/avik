@@ -1,0 +1,345 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0px;
+}
+
+ul {
+    list-style: none;
+}
+.header-top {
+    padding: 20px 0;
+    border-bottom: 1px;
+}
+
+.text{
+    position: relative;
+    top: -80px;
+}
+
+.header-top .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.search-icon i {
+    font-size: 20px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.header-icons {
+    display: flex;
+    gap: 25px;
+}
+
+.header-icons i {
+    font-size: 20px;
+}
+
+.header-nav {
+    padding: 15px 0;
+    border-bottom: 1px;
+}
+
+.header-nav .container ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.hero-section {
+    display: flex;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    min-height: 600px;
+    background-color: #2A254B;
+}
+
+.hero-content {
+    flex: 1;
+    padding: 80px 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    line-height: 1.1;
+    margin-bottom: 30px;
+    font-weight: 600;
+    max-width: 550px;
+    color:#fff;
+}
+
+.view-collection-btn {
+    background-color: rgba(255, 255, 255, 0.1);
+    color:#fff;
+    border: none;
+    padding: 15px 30px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    align-self: flex-start; 
+    margin-bottom: 40px;
+    position: relative;
+    top: -90px;
+}
+
+.hero-content p {
+    font-size: 16px;
+    color: #fff;
+    line-height: 1.8;
+    max-width: 550px;
+}
+
+.hero-image {
+    flex: 1; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px; 
+}
+
+.hero-image img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.main_Delivery{
+    display: flex;
+    justify-content: center;  
+}
+.section_Delivery{
+    max-width: 1280px;
+    margin: 60px;
+    padding: 0px; 
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 80px auto;
+    grid-template-areas:
+    "hero-Delivery hero-Delivery hero-Delivery hero-Delivery"
+    "Delivery Checkmark Purchase Sprout"
+    "Delivery Checkmark Purchase Sprout"
+    "Delivery Checkmark Purchase Sprout"
+    "Delivery Checkmark Purchase Sprout";
+}
+.Delivery{grid-area: Delivery;}
+.Checkmark{grid-area: Checkmark;}
+.Purchase{grid-area: Purchase;}
+.Sprout{grid-area: Sprout;}
+.hero-Delivery{
+    display: flex;
+    justify-content: center;
+    grid-area: hero-Delivery;
+}
+
+.section_ceramics{
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0px; 
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: auto auto auto;
+    grid-template-areas:
+    "ceramics ceramics ceramics ceramics"
+    "ctul vaza vazochka lampa"
+}
+.ceramics{grid-area: ceramics;}
+.ctul{grid-area: ctul;}
+.vaza{grid-area: vaza;}
+.vazochka{grid-area: vazochka;}
+.lampa{grid-area: lampa;}
+.button{
+    background-color:#F9F9F9;
+    color:#000;
+    border: none;
+    padding: 15px 30px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    align-self: flex-start; 
+    margin-bottom: 40px;
+    position: relative;
+    left: 460px;
+}
+
+.section_products{
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0px; 
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: auto auto;
+    grid-template-areas:
+    "products products products products"
+    "divanchik divanchik ctul stul"
+}
+.products{grid-area: products;}
+.divanchik{grid-area: divanchik;}
+.ctul{grid-area: ctul;}
+.stul{grid-area: stul;}
+.button_products{
+    background-color:#F9F9F9;
+    color:#000;
+    border: none;
+    padding: 15px 10px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 100;
+    align-self: flex-start; 
+    margin-bottom: 40px;
+    position: relative;
+    left: 460px;
+}
+
+.section_email{
+    min-height: 400px;
+    max-width: 1280px;
+    margin: 80px auto;
+    padding: 0px;
+    display: flex;
+    justify-content: center;
+    background-color: #F9F9F9;
+}
+.input_email{
+    background-color:#fff;
+    color:#000;
+    border: none;
+    padding: 15px 30px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    width: 300px;
+    align-self: flex-start; 
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    left: 45px;
+    top: 180px;
+}
+.input_h1{
+    position: relative;
+    top: 50px;
+}
+.input_p{
+    text-align: center;
+    position: relative;
+    top: 50px;
+}
+.button_input{
+    position: relative;
+    left: 300px;
+    top: 90px;
+    background-color:#2A254B;
+    color:#fff;
+    border: none;
+    padding: 15px 30px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    align-self: flex-start; 
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: center;
+}
+.text_room{
+    position: relative;
+    top: 10px;
+}
+.section_room{
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0px;
+    display: flex;
+    justify-content: center;
+}
+
+.button_room{
+    background-color:#F9F9F9;
+    color:#000;
+    border: none;
+    padding: 15px 30px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    align-self: flex-start; 
+    margin-bottom: 40px;
+    position: relative;
+    top: 400px; 
+}
+.text_p{
+    position: relative;
+    top: -40px;
+}
+.section_Menu{
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    min-height: 400px;
+    background-color: #2A254B;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: auto auto auto;
+    grid-template-areas:
+    "Menu Categories Our_company Join_our_mailing_list Join_our_mailing_list"
+    "img_Line img_Line img_Line img_Line img_Line"
+    "span_menu . . . ."
+}
+.Menu{grid-area: Menu;
+color: #fff;}
+.Categories{grid-area: Categories;
+color: #fff;}
+.Our_company{grid-area: Our_company;
+color: #fff;}
+.Join_our_mailing_list{grid-area: Join_our_mailing_list;
+color: #fff;}
+.img_Line{grid-area: img_Line;
+color: #fff;}
+.span_menu{grid-area: span_menu;
+color: #fff;}
+.input_mail{
+    background-color:#f9f9f92e;
+    color: #F9F9F9;
+    border: none;
+    padding: 15px 30px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    width: 355px;
+    align-self: flex-start; 
+    margin-bottom: 40px;
+}
+.button_input_mail{
+    background-color:#fff;
+    color:#000;
+    border: none;
+    padding: 15px 30px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    align-self: flex-start; 
+    margin-bottom: 40px;
+}
